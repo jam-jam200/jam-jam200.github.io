@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PM playbook · Jessica Oyakhilome</title>
+  <meta name="claude:search" content="PM playbook: project stages from research to release, results by company, an example weekly delivery report with a burndown chart, a project tracker with developer and management views, a quality metrics calculator and a risk matrix.">
+  <meta name="description" content="How Jessica Oyakhilome runs delivery: design and approval before development, daily standups, weekly demos and a weekly delivery report, project trackers, burndown, defect density and escape rate, and a risk matrix.">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+  <meta name="theme-color" content="#FAF6EF">
+  <meta property="og:url" content="https://jam-jam200.github.io/pm-playbook.html">
+  <link rel="canonical" href="https://jam-jam200.github.io/pm-playbook.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Jessica Oyakhilome">
+  <meta property="og:title" content="PM playbook · Jessica Oyakhilome">
+  <meta property="og:description" content="How Jessica Oyakhilome runs delivery: design and approval before development, daily standups, weekly demos and a weekly delivery report, project trackers, burndown, defect density and escape rate, and a risk matrix.">
+  <meta property="og:image" content="https://jam-jam200.github.io/images/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Jessica Oyakhilome, Technical Project Manager and QA Engineer">
+  <meta name="twitter:card" content="summary_large_image">
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem("jo-theme");
+        if (!t) t = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+        document.documentElement.setAttribute("data-theme", t);
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+  <script src="js/effects.js" defer></script>
+  <script src="js/tabs.js" defer></script>
+  <script src="js/pm.js" defer></script>
+  <script src="js/pagetabs.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Jessica Oyakhilome, home">
+        <span class="brand-mark" aria-hidden="true">JO</span>
+      </a>
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="qa-playbook.html">QA playbook</a></li>
+          <li><a href="pm-playbook.html" aria-current="page">PM playbook</a></li>
+          <li><a href="experience.html">Experience</a></li>
+          <li><a href="references.html">References</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <a class="btn btn-ghost btn-sm linkedin-btn" href="https://www.linkedin.com/in/jessica-oyakhilome-114b83433" target="_blank" rel="noopener" aria-label="Jessica on LinkedIn (opens in a new tab)">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+          <span class="label">LinkedIn</span>
+        </a>
+        <button class="icon-btn theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+        </button>
+        <button class="icon-btn menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow" data-reveal>PM playbook</span>
+        <h1 data-reveal style="--d:.08s">How I run delivery, from first idea to release</h1>
+        <p class="lead" data-reveal style="--d:.16s">I&rsquo;ve run projects in startups, mostly remote, where the team is small and nobody has time to guess what&rsquo;s going on. So I keep it simple: agree the plan before anyone builds, make sure every blocker has an owner, and show progress through working software instead of status updates. Here&rsquo;s how that works in practice.</p>
+        <ol class="principles">
+          <li data-reveal style="--d:.20s"><span class="pr-num">1</span><span><strong>Nothing gets built until it&rsquo;s been designed and approved,</strong> with product owners and management.</span></li>
+          <li data-reveal style="--d:.26s"><span class="pr-num">2</span><span><strong>Every blocker has an owner</strong> before the day starts.</span></li>
+          <li data-reveal style="--d:.32s"><span class="pr-num">3</span><span><strong>Progress is shown, not described:</strong> a weekly demo of working software.</span></li>
+          <li data-reveal style="--d:.38s"><span class="pr-num">4</span><span><strong>Report what shipped, what slipped and why,</strong> so the numbers can be trusted.</span></li>
+        </ol>
+      </div>
+    </section>
+
+    <nav class="page-tabs" aria-label="On this page">
+      <div class="container"><div class="page-tabs-inner">
+        <a href="#results">Results by company</a>
+        <a href="#lifecycle">How a project runs</a>
+        <a href="#report">Weekly delivery report</a>
+        <a href="#tracker">Project tracker</a>
+        <a href="#metrics">Metrics &amp; risk</a>
+      </div></div>
+    </nav>
+
+    <!-- Results by company -->
+    <section class="section-tight" id="results" aria-labelledby="pm-stories-title">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <h2 id="pm-stories-title">What I changed, and what it led to</h2>
+          <p class="muted">The same shape as my QA stories: the problem, what I changed, and the result.</p>
+        </div>
+
+        <div class="tabs" role="tablist" aria-label="Company stories" data-reveal>
+          <button class="tab" role="tab" type="button" id="tab-pm-softgem" aria-controls="pm-softgem" aria-selected="true"><span class="tab-name">SoftGEM</span><span class="tab-meta">Reporting and delivery</span></button>
+          <button class="tab" role="tab" type="button" id="tab-pm-loopscribe" aria-controls="pm-loopscribe" aria-selected="false" tabindex="-1"><span class="tab-name">Loopscribe</span><span class="tab-meta">Five products launched</span></button>
+        </div>
+
+        <article class="tab-panel story" id="pm-softgem" role="tabpanel" aria-labelledby="tab-pm-softgem" tabindex="0">
+          <div class="story-flow">
+            <div class="story-step step-problem"><h3>The problem</h3><p>Weekly reporting was disputed. Management couldn&rsquo;t rely on the status they were given, and the cause of a delay wasn&rsquo;t always clear.</p></div>
+            <div class="story-step step-change"><h3>What I changed</h3><ul>
+              <li>Introduced a weekly delivery report: what shipped, what slipped and why.</li>
+              <li>Added a weekly demo of working software.</li>
+              <li>Set up project trackers that show each developer their own work, and give management an accurate status for each project, including the cause of any delay.</li>
+              <li>Own the design and approval stage every project passes through before development.</li>
+              <li>Lead daily standups and sprint planning.</li>
+            </ul></div>
+            <div class="story-step step-result"><h3>The result</h3><ul class="results">
+              <li><span class="r-num">Trusted</span><span>weekly reporting, where it used to be disputed</span></li>
+              <li><span class="r-num">5</span><span>projects through design and approval to date</span></li>
+              <li><span class="r-num">~30%</span><span>fewer post-release defects</span></li>
+            </ul></div>
+          </div>
+        </article>
+
+        <article class="tab-panel story" id="pm-loopscribe" role="tabpanel" aria-labelledby="tab-pm-loopscribe" tabindex="0" hidden>
+          <div class="story-flow">
+            <div class="story-step step-problem"><h3>The problem</h3><p>A startup with five AI-powered learning products to get from backlog to launch, and bugs that customers were finding first.</p></div>
+            <div class="story-step step-change"><h3>What I changed</h3><ul>
+              <li>Led the product research and competitive analysis that shaped each product before it was built.</li>
+              <li>Planned and ran the sprints from backlog to launch.</li>
+              <li>Reviewed user flows with the UI designer at wireframe stage.</li>
+              <li>Made acceptance criteria part of the definition of done.</li>
+              <li>Hosted weekly demos, so the founder and team tracked progress through working software.</li>
+            </ul></div>
+            <div class="story-step step-result"><h3>The result</h3><ul class="results">
+              <li><span class="r-num">5</span><span>products launched: MedScroll, Podcasts, Clinical Exams, Slides and Nexus</span></li>
+              <li><span class="r-num">~50%</span><span>fewer customer-reported bugs</span></li>
+              <li><span class="r-num">Earlier</span><span>design problems caught before development</span></li>
+            </ul></div>
+          </div>
+        </article>
+
+
+      </div>
+    </section>
+
+    <!-- Lifecycle -->
+    <section class="section section-alt" id="lifecycle" aria-labelledby="life-title">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <h2 id="life-title">How a project runs, from idea to release</h2>
+          <p class="muted">Every project passes through the same stages. Click a stage to see what I do there, and what has to be true before it moves on.</p>
+        </div>
+        <div class="life" data-reveal>
+          <ol class="life-steps" id="life-steps" role="tablist" aria-label="Project stages"></ol>
+          <div class="life-panel" id="life-panel" role="tabpanel" aria-live="polite"></div>
+        </div>
+        <div class="rhythm" data-reveal>
+          <h3 class="sub-h">The rhythm that keeps it moving</h3>
+          <div class="rhythm-grid">
+            <div class="rhythm-item"><span class="rh-when">Every day</span><strong>Daily standup</strong><span>Priorities set, and every blocker has an owner.</span></div>
+            <div class="rhythm-item"><span class="rh-when">Every sprint</span><strong>Sprint planning</strong><span>Work broken into tasks, each with acceptance criteria.</span></div>
+            <div class="rhythm-item"><span class="rh-when">Every week</span><strong>Demo</strong><span>Working software, not slides.</span></div>
+            <div class="rhythm-item"><span class="rh-when">Every week</span><strong>Delivery report</strong><span>What shipped, what slipped and why.</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Weekly delivery report -->
+    <section class="section" id="report" aria-labelledby="report-title">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <h2 id="report-title">The weekly delivery report</h2>
+          <p class="muted">This is the report that turned disputed weekly updates into trusted ones. It&rsquo;s short on purpose: one page, read in two minutes.</p>
+        </div>
+        <p class="example-note" data-reveal><strong>Disclaimer:</strong>&nbsp;the project, people and numbers below are made up to show the format. No real company data.</p>
+        <article class="card wr" data-reveal>
+          <header class="wr-head">
+            <div>
+              <span class="wr-kicker">Weekly delivery report</span>
+              <h3>Wallet app &middot; Sprint 6, week 2</h3>
+            </div>
+            <span class="wr-status" id="wr-status"><span class="wr-dot" aria-hidden="true"></span>At risk</span>
+          </header>
+
+          <div class="wr-grid">
+            <div class="wr-col">
+              <h4><span class="wr-ico ok" aria-hidden="true">&#10003;</span>What shipped</h4>
+              <ul>
+                <li>Transfer between wallets, with balances updated on both sides</li>
+                <li>Transaction history filters</li>
+                <li>Fix for BUG-01, retested and closed</li>
+              </ul>
+            </div>
+            <div class="wr-col">
+              <h4><span class="wr-ico slip" aria-hidden="true">&#8635;</span>What slipped, and why</h4>
+              <ul>
+                <li><strong>Bill payments:</strong> the provider&rsquo;s test environment was down for two days. Moved to next sprint.</li>
+                <li><strong>Multi-level approval:</strong> the approval rules changed after sign-off. Back in design for a day, then rebuilt.</li>
+              </ul>
+            </div>
+            <div class="wr-col">
+              <h4><span class="wr-ico risk" aria-hidden="true">!</span>Risks and asks</h4>
+              <ul>
+                <li>Need a decision on approval limits by Wednesday to keep the release date.</li>
+                <li>Two critical bugs open. Both have owners and are due before the demo.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="wr-bottom">
+            <figure class="burn" aria-labelledby="burn-cap">
+              <figcaption id="burn-cap"><strong>Sprint burndown</strong><span class="muted"> &middot; story points left, by working day</span></figcaption>
+              <div class="burn-legend" aria-hidden="true">
+                <span><i class="lg-ideal"></i>Ideal</span>
+                <span><i class="lg-actual"></i>Actual</span>
+              </div>
+              <div class="burn-wrap" id="burn-wrap">
+                <svg id="burn" role="img" aria-label="Burndown chart. The team started at 40 points and has 18 left on day 7. The ideal line has 12 left on day 7."></svg>
+                <div class="burn-tip" id="burn-tip" hidden></div>
+              </div>
+              <button class="link-btn" type="button" id="burn-table-btn" aria-expanded="false" aria-controls="burn-table">Show as a table</button>
+              <div class="scroll" id="burn-table" hidden></div>
+            </figure>
+            <div class="wr-metrics">
+              <div class="wr-metric"><span class="wm-label">Defect density</span><span class="wm-num">0.6</span><span class="wm-sub">bugs per story point this sprint</span></div>
+              <div class="wr-metric"><span class="wm-label">Defect escape rate</span><span class="wm-num">8%</span><span class="wm-sub">of bugs found after release</span></div>
+              <div class="wr-metric"><span class="wm-label">Next demo</span><span class="wm-num">Friday</span><span class="wm-sub">transfers, history and approvals</span></div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Project tracker -->
+    <section class="section section-alt" id="tracker" aria-labelledby="tracker-title">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <h2 id="tracker-title">One tracker, two views</h2>
+          <p class="muted">The same tracker answers two different questions. A developer sees their own work. Management sees each project&rsquo;s status, and the cause of any delay. Switch between them below.</p>
+        </div>
+        <p class="example-note" data-reveal><strong>Disclaimer:</strong>&nbsp;example projects and people, made up to show the format.</p>
+        <div class="tracker" data-reveal>
+          <div class="tracker-bar">
+            <div class="seg" role="radiogroup" aria-label="Tracker view" id="tr-view">
+              <button type="button" role="radio" aria-checked="true" data-view="dev">Developer view</button>
+              <button type="button" role="radio" aria-checked="false" data-view="mgmt">Management view</button>
+            </div>
+            <label class="tr-who" id="tr-who-wrap">Viewing as
+              <select id="tr-who"></select>
+            </label>
+          </div>
+          <div id="tr-body" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Metrics & risk -->
+    <section class="section" id="metrics" aria-labelledby="metrics-title">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <h2 id="metrics-title">The numbers I watch, and how I rank risk</h2>
+          <p class="muted">I use defect density, defect escape rate and burndown to forecast delivery and spot risk early. Try the calculator, then the risk matrix I use to decide what gets fixed first.</p>
+        </div>
+        <div class="grid grid-2 metrics-grid">
+          <div class="card calc" data-reveal>
+            <h3>Quality calculator</h3>
+            <p class="muted small">Change the numbers to see how each metric moves.</p>
+            <div class="calc-inputs">
+              <label>Bugs found before release<input type="number" id="c-before" min="0" max="999" value="18"></label>
+              <label>Bugs found after release<input type="number" id="c-after" min="0" max="999" value="2"></label>
+              <label>Story points delivered<input type="number" id="c-points" min="1" max="999" value="34"></label>
+            </div>
+            <div class="calc-out">
+              <div class="calc-row">
+                <div><strong>Defect density</strong><span class="muted small">all bugs &divide; story points</span></div>
+                <span class="calc-num" id="c-density">0.59</span>
+              </div>
+              <div class="calc-row">
+                <div><strong>Defect escape rate</strong><span class="muted small">bugs after release &divide; all bugs</span></div>
+                <span class="calc-num" id="c-escape">10%</span>
+              </div>
+              <div class="calc-meter" aria-hidden="true"><span id="c-meter"></span></div>
+              <p class="calc-note" id="c-note"></p>
+            </div>
+          </div>
+          <div class="card risk" data-reveal style="--d:.08s">
+            <h3>Risk matrix</h3>
+            <p class="muted small">How likely is it, and how much would it hurt? Click a square.</p>
+            <div class="risk-wrap">
+              <span class="risk-y">Impact &rarr;</span>
+              <div class="risk-grid" id="risk-grid" role="grid" aria-label="Risk matrix: impact by likelihood"></div>
+              <span class="risk-x">Likelihood &rarr;</span>
+            </div>
+            <div class="risk-out" id="risk-out" aria-live="polite"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© <span id="year">2026</span> Jessica Oyakhilome · Lagos, Nigeria</span>
+      <div class="footer-links">
+        <a href="mailto:fruitfuljessica@gmail.com">Email</a>
+        <a href="https://www.linkedin.com/in/jessica-oyakhilome-114b83433" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="contact.html">CVs</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
