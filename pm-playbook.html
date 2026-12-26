@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>PM playbook · Jessica Oyakhilome</title>
-  <meta name="claude:search" content="PM playbook: project stages from research to release, results by company, an example weekly delivery report with a burndown chart, a project tracker with developer and management views, a quality metrics calculator and a risk matrix.">
-  <meta name="description" content="How Jessica Oyakhilome runs delivery: design and approval before development, daily standups, weekly demos and a weekly delivery report, project trackers, burndown, defect density and escape rate, and a risk matrix.">
+  <meta name="claude:search" content="PM playbook: results by company, project stages from research to release, the delivery rhythm, and a project tracker with developer and management views.">
+  <meta name="description" content="How Jessica Oyakhilome runs delivery: design and approval before development, daily standups, weekly demos, and project trackers with a developer view and a management view.">
   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
   <meta name="theme-color" content="#FAF6EF">
@@ -14,7 +14,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Jessica Oyakhilome">
   <meta property="og:title" content="PM playbook · Jessica Oyakhilome">
-  <meta property="og:description" content="How Jessica Oyakhilome runs delivery: design and approval before development, daily standups, weekly demos and a weekly delivery report, project trackers, burndown, defect density and escape rate, and a risk matrix.">
+  <meta property="og:description" content="How Jessica Oyakhilome runs delivery: design and approval before development, daily standups, weekly demos, and project trackers with a developer view and a management view.">
   <meta property="og:image" content="https://jam-jam200.github.io/images/og-image.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -90,9 +90,7 @@
       <div class="container"><div class="page-tabs-inner">
         <a href="#results">Results by company</a>
         <a href="#lifecycle">How a project runs</a>
-        <a href="#report">Weekly delivery report</a>
         <a href="#tracker">Project tracker</a>
-        <a href="#metrics">Metrics &amp; risk</a>
       </div></div>
     </nav>
 
@@ -145,7 +143,6 @@
           </div>
         </article>
 
-
       </div>
     </section>
 
@@ -172,74 +169,8 @@
       </div>
     </section>
 
-    <!-- Weekly delivery report -->
-    <section class="section" id="report" aria-labelledby="report-title">
-      <div class="container">
-        <div class="section-head" data-reveal>
-          <h2 id="report-title">The weekly delivery report</h2>
-          <p class="muted">This is the report that turned disputed weekly updates into trusted ones. It&rsquo;s short on purpose: one page, read in two minutes.</p>
-        </div>
-        <p class="example-note" data-reveal><strong>Disclaimer:</strong>&nbsp;the project, people and numbers below are made up to show the format. No real company data.</p>
-        <article class="card wr" data-reveal>
-          <header class="wr-head">
-            <div>
-              <span class="wr-kicker">Weekly delivery report</span>
-              <h3>Wallet app &middot; Sprint 6, week 2</h3>
-            </div>
-            <span class="wr-status" id="wr-status"><span class="wr-dot" aria-hidden="true"></span>At risk</span>
-          </header>
-
-          <div class="wr-grid">
-            <div class="wr-col">
-              <h4><span class="wr-ico ok" aria-hidden="true">&#10003;</span>What shipped</h4>
-              <ul>
-                <li>Transfer between wallets, with balances updated on both sides</li>
-                <li>Transaction history filters</li>
-                <li>Fix for BUG-01, retested and closed</li>
-              </ul>
-            </div>
-            <div class="wr-col">
-              <h4><span class="wr-ico slip" aria-hidden="true">&#8635;</span>What slipped, and why</h4>
-              <ul>
-                <li><strong>Bill payments:</strong> the provider&rsquo;s test environment was down for two days. Moved to next sprint.</li>
-                <li><strong>Multi-level approval:</strong> the approval rules changed after sign-off. Back in design for a day, then rebuilt.</li>
-              </ul>
-            </div>
-            <div class="wr-col">
-              <h4><span class="wr-ico risk" aria-hidden="true">!</span>Risks and asks</h4>
-              <ul>
-                <li>Need a decision on approval limits by Wednesday to keep the release date.</li>
-                <li>Two critical bugs open. Both have owners and are due before the demo.</li>
-              </ul>
-            </div>
-          </div>
-
-          <div class="wr-bottom">
-            <figure class="burn" aria-labelledby="burn-cap">
-              <figcaption id="burn-cap"><strong>Sprint burndown</strong><span class="muted"> &middot; story points left, by working day</span></figcaption>
-              <div class="burn-legend" aria-hidden="true">
-                <span><i class="lg-ideal"></i>Ideal</span>
-                <span><i class="lg-actual"></i>Actual</span>
-              </div>
-              <div class="burn-wrap" id="burn-wrap">
-                <svg id="burn" role="img" aria-label="Burndown chart. The team started at 40 points and has 18 left on day 7. The ideal line has 12 left on day 7."></svg>
-                <div class="burn-tip" id="burn-tip" hidden></div>
-              </div>
-              <button class="link-btn" type="button" id="burn-table-btn" aria-expanded="false" aria-controls="burn-table">Show as a table</button>
-              <div class="scroll" id="burn-table" hidden></div>
-            </figure>
-            <div class="wr-metrics">
-              <div class="wr-metric"><span class="wm-label">Defect density</span><span class="wm-num">0.6</span><span class="wm-sub">bugs per story point this sprint</span></div>
-              <div class="wr-metric"><span class="wm-label">Defect escape rate</span><span class="wm-num">8%</span><span class="wm-sub">of bugs found after release</span></div>
-              <div class="wr-metric"><span class="wm-label">Next demo</span><span class="wm-num">Friday</span><span class="wm-sub">transfers, history and approvals</span></div>
-            </div>
-          </div>
-        </article>
-      </div>
-    </section>
-
     <!-- Project tracker -->
-    <section class="section section-alt" id="tracker" aria-labelledby="tracker-title">
+    <section class="section" id="tracker" aria-labelledby="tracker-title">
       <div class="container">
         <div class="section-head" data-reveal>
           <h2 id="tracker-title">One tracker, two views</h2>
@@ -257,49 +188,6 @@
             </label>
           </div>
           <div id="tr-body" aria-live="polite"></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Metrics & risk -->
-    <section class="section" id="metrics" aria-labelledby="metrics-title">
-      <div class="container">
-        <div class="section-head" data-reveal>
-          <h2 id="metrics-title">The numbers I watch, and how I rank risk</h2>
-          <p class="muted">I use defect density, defect escape rate and burndown to forecast delivery and spot risk early. Try the calculator, then the risk matrix I use to decide what gets fixed first.</p>
-        </div>
-        <div class="grid grid-2 metrics-grid">
-          <div class="card calc" data-reveal>
-            <h3>Quality calculator</h3>
-            <p class="muted small">Change the numbers to see how each metric moves.</p>
-            <div class="calc-inputs">
-              <label>Bugs found before release<input type="number" id="c-before" min="0" max="999" value="18"></label>
-              <label>Bugs found after release<input type="number" id="c-after" min="0" max="999" value="2"></label>
-              <label>Story points delivered<input type="number" id="c-points" min="1" max="999" value="34"></label>
-            </div>
-            <div class="calc-out">
-              <div class="calc-row">
-                <div><strong>Defect density</strong><span class="muted small">all bugs &divide; story points</span></div>
-                <span class="calc-num" id="c-density">0.59</span>
-              </div>
-              <div class="calc-row">
-                <div><strong>Defect escape rate</strong><span class="muted small">bugs after release &divide; all bugs</span></div>
-                <span class="calc-num" id="c-escape">10%</span>
-              </div>
-              <div class="calc-meter" aria-hidden="true"><span id="c-meter"></span></div>
-              <p class="calc-note" id="c-note"></p>
-            </div>
-          </div>
-          <div class="card risk" data-reveal style="--d:.08s">
-            <h3>Risk matrix</h3>
-            <p class="muted small">How likely is it, and how much would it hurt? Click a square.</p>
-            <div class="risk-wrap">
-              <span class="risk-y">Impact &rarr;</span>
-              <div class="risk-grid" id="risk-grid" role="grid" aria-label="Risk matrix: impact by likelihood"></div>
-              <span class="risk-x">Likelihood &rarr;</span>
-            </div>
-            <div class="risk-out" id="risk-out" aria-live="polite"></div>
-          </div>
         </div>
       </div>
     </section>
