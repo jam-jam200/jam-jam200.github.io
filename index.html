@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Jessica Oyakhilome · Technical Project Manager & QA Engineer</title>
-  <meta name="claude:search" content="One-page portfolio for a Technical Project Manager and QA Engineer: introduction, PM and QA merge track, tools, QA playbook with company results, tickable acceptance criteria and a UAT checklist, experience timeline, education, and contact with CVs. Light and dark mode.">
-  <meta name="description" content="Jessica Oyakhilome: Technical Project Manager and QA Engineer. How I test and agree what done means, my experience, and how to get in touch.">
+  <title>Jessica Oyakhilome · QA Engineer</title>
+  <meta name="claude:search" content="One-page portfolio for a QA Engineer: introduction, tools, QA playbook with company results, tickable acceptance criteria and a UAT checklist, experience timeline, education, and contact with CVs. Light and dark mode.">
+  <meta name="description" content="Jessica Oyakhilome: QA Engineer. How I test and agree what done means, my experience, and how to get in touch.">
   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
   <meta name="theme-color" content="#FAF6EF">
@@ -13,12 +13,12 @@
   <link rel="canonical" href="https://jam-jam200.github.io/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Jessica Oyakhilome">
-  <meta property="og:title" content="Jessica Oyakhilome · Technical Project Manager & QA Engineer">
-  <meta property="og:description" content="Jessica Oyakhilome: Technical Project Manager and QA Engineer. How I test and agree what done means, my experience, and how to get in touch.">
+  <meta property="og:title" content="Jessica Oyakhilome · QA Engineer">
+  <meta property="og:description" content="Jessica Oyakhilome: QA Engineer. How I test and agree what done means, my experience, and how to get in touch.">
   <meta property="og:image" content="https://jam-jam200.github.io/images/og-image.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Jessica Oyakhilome, Technical Project Manager and QA Engineer">
+  <meta property="og:image:alt" content="Jessica Oyakhilome, QA Engineer">
   <meta name="twitter:card" content="summary_large_image">
   <script>
     (function () {
@@ -81,14 +81,12 @@
           <p class="hello" data-reveal>Hi, I'm <span class="signature">Jessica Oyakhilome</span></p>
           <h1 class="motto" data-reveal style="--d:.08s">I make sure what ships <span class="brush">actually works.</span></h1>
           <p class="hero-role" data-reveal style="--d:.16s">
-            <span class="pm">Technical Project Manager</span>
-            <span class="amp">&amp;</span>
             <span class="qa">QA Engineer</span>
           </p>
           <p class="lead lead-human" data-reveal style="--d:.24s">
             4 years of testing software.<br>
-            ~3 years running the projects that build it.<br>
-            Somewhere along the way,<br>I stopped seeing them as two different jobs.
+            Web, mobile, APIs and AI features.<br>
+            I start with the requirements, not the finished build,<br>so problems are caught while they&rsquo;re still cheap to fix.
           </p>
           <div class="hero-meta" data-reveal style="--d:.32s">
             <span>
@@ -143,65 +141,6 @@
       </div>
     </section>
 
-    <!-- Where PM and QA merge (interactive) -->
-    <section class="section section-alt merge" id="merge" data-lens="both" aria-labelledby="merge-title">
-      <div class="container">
-        <div class="merge-head" data-reveal>
-          <div class="section-head">
-            <span class="eyebrow">Where PM and QA merge</span>
-            <h2 id="merge-title">Two roles, one line to launch.</h2>
-            <p class="muted">Most teams pass work from project management to QA like a baton. I carry both, so quality is planned in, not inspected at the end. Pick a stage and see where they meet.</p>
-          </div>
-          <div class="merge-controls">
-            <div class="lens" role="radiogroup" aria-label="View as">
-              <span class="lens-label">View as</span>
-              <button type="button" role="radio" aria-checked="false" data-lens="pm" id="lens-pm">PM</button>
-              <button type="button" role="radio" aria-checked="true" data-lens="both" id="lens-both">Both</button>
-              <button type="button" role="radio" aria-checked="false" data-lens="qa" id="lens-qa">QA</button>
-            </div>
-            <button type="button" class="btn btn-primary btn-sm" id="run-sprint">
-              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
-              <span>Run the sprint</span>
-            </button>
-          </div>
-        </div>
-
-        <div class="track" aria-hidden="false" data-reveal style="--d:.1s">
-          <div class="lane-labels" aria-hidden="true">
-            <span class="lane-label pm">Project management</span>
-            <span class="lane-label qa">Quality assurance</span>
-          </div>
-          <svg class="lanes" viewBox="0 0 1000 200" preserveAspectRatio="none" aria-hidden="true" focusable="false">
-            <defs>
-              <linearGradient id="merged-grad" gradientUnits="userSpaceOnUse" x1="875" x2="1000" y1="100" y2="100">
-                <stop offset="0" style="stop-color: var(--accent)"/>
-                <stop offset="1" style="stop-color: var(--sand-strong)"/>
-              </linearGradient>
-              <clipPath id="progress-clip"><rect id="progress-rect" x="0" y="0" width="0" height="200"/></clipPath>
-            </defs>
-            <g class="lane-base">
-              <path class="lane lane-pm" d="M0 45 C 60 45, 80 100, 125 100 S 200 155, 250 155 S 330 100, 375 100 S 450 45, 500 45 S 580 100, 625 100 S 700 155, 750 155 S 830 100, 875 100"/>
-              <path class="lane lane-qa" d="M0 155 C 60 155, 80 100, 125 100 S 200 45, 250 45 S 330 100, 375 100 S 450 155, 500 155 S 580 100, 625 100 S 700 45, 750 45 S 830 100, 875 100"/>
-              <path class="lane lane-merged" d="M875 100 L 1000 100"/>
-            </g>
-            <g class="lane-progress" clip-path="url(#progress-clip)">
-              <path class="lane lane-pm" d="M0 45 C 60 45, 80 100, 125 100 S 200 155, 250 155 S 330 100, 375 100 S 450 45, 500 45 S 580 100, 625 100 S 700 155, 750 155 S 830 100, 875 100"/>
-              <path class="lane lane-qa" d="M0 155 C 60 155, 80 100, 125 100 S 200 45, 250 45 S 330 100, 375 100 S 450 155, 500 155 S 580 100, 625 100 S 700 45, 750 45 S 830 100, 875 100"/>
-              <path class="lane lane-merged" d="M875 100 L 1000 100"/>
-            </g>
-          </svg>
-          <div class="stages" role="tablist" aria-label="Delivery stages" id="stages"></div>
-        </div>
-
-        <div class="stage-panel" id="stage-panel" role="tabpanel" aria-live="polite"></div>
-
-        <p class="shipped" id="shipped" hidden>
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
-          Shipped, and it actually works.
-        </p>
-      </div>
-    </section>
-
     <!-- Tools -->
     <section class="section-tight">
       <div class="container tools-wide">
@@ -243,7 +182,6 @@
         </ol>
       </div>
     </section>
-
 
     <!-- Company stories -->
     <section class="section-tight" id="qa-results" aria-labelledby="stories-title">
@@ -703,7 +641,6 @@
               <button class="btn btn-ghost btn-sm copy-btn" type="button" data-copy="fruitfuljessica@gmail.com">Copy</button>
             </div>
           </article>
-
 
           <article class="c-card" data-reveal style="--d:.08s">
             <span class="c-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45z"/></svg></span>
