@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Jessica Oyakhilome · QA Engineer</title>
-  <meta name="claude:search" content="One-page portfolio for a QA Engineer: introduction, tools, QA playbook with company results, tickable acceptance criteria and a UAT checklist, experience timeline, education, and contact with CVs. Light and dark mode.">
+  <meta name="claude:search" content="One-page portfolio for a QA Engineer: introduction with education, tools, experience timeline, QA playbook with company results, tickable acceptance criteria and a UAT checklist, and contact with CVs. Light and dark mode.">
   <meta name="description" content="Jessica Oyakhilome: QA Engineer. How I test and agree what done means, my experience, and how to get in touch.">
   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
@@ -52,8 +52,9 @@
       </a>
       <nav class="site-nav" id="site-nav" aria-label="Main">
         <ul>
-          <li><a href="#qa">QA playbook</a></li>
+          <li><a href="#tools">Tools</a></li>
           <li><a href="#experience">Experience</a></li>
+          <li><a href="#qa">QA playbook</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
       </nav>
@@ -88,14 +89,13 @@
             Web, mobile, APIs and AI features.<br>
             I start with the requirements, not the finished build,<br>so problems are caught while they&rsquo;re still cheap to fix.
           </p>
-          <div class="hero-meta" data-reveal style="--d:.32s">
-            <span>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15l-3.5 2 1-4-3-2.7 4-.3L12 6l1.5 4 4 .3-3 2.7 1 4z"/><circle cx="12" cy="12" r="10"/></svg>
-              ISTQB CTFL certified
-            </span>
-          </div>
+          <ul class="creds" data-reveal style="--d:.32s" aria-label="Education and certifications">
+            <li><span class="cred-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg></span><span><strong>M.Sc. Computing and Information Systems</strong> <em>Distinction</em><small>Liverpool John Moores University, UK &middot; 2023&ndash;2025</small></span></li>
+            <li><span class="cred-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg></span><span><strong>B.Sc. Computer Science</strong> <em>First Class</em><small>Babcock University &middot; 2018&ndash;2022</small></span></li>
+            <li><span class="cred-ico sand"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="6"/><path d="m8.5 14-1.5 8 5-3 5 3-1.5-8"/></svg></span><span><strong>ISTQB CTFL</strong> <small class="inline">2022</small> &middot; <strong>IT Project Management</strong> <small class="inline">Kennedia Consulting &middot; 2026</small></span></li>
+          </ul>
           <div class="hero-actions" data-reveal style="--d:.44s">
-            <a class="btn btn-primary" href="#qa">See my work</a>
+            <a class="btn btn-primary" href="#experience">See my work</a>
             <a class="btn btn-ghost" href="#contact">Get in touch</a>
           </div>
         </div>
@@ -142,191 +142,31 @@
     </section>
 
     <!-- Tools -->
-    <section class="section-tight">
-      <div class="container tools-wide">
-        <div>
+    <section class="section tools-section" id="tools" aria-labelledby="tools-title">
+      <div class="container">
+        <div class="section-head" data-reveal>
           <span class="eyebrow">Tools</span>
-          <div class="tool-groups">
-            <div class="tool-group" data-reveal style="--d:0.10s">
-              <h3 class="tool-group-label">Testing &amp; QA</h3>
-              <div class="tags"><span class="tag tag-sand">Playwright</span><span class="tag tag-sand">Cypress</span><span class="tag tag-sand">JMeter</span><span class="tag tag-sand">Postman</span><span class="tag tag-sand">Swagger</span><span class="tag tag-sand">BrowserStack</span><span class="tag tag-sand">TestFlight</span><span class="tag tag-sand">Chrome DevTools</span></div>
-            </div>
-            <div class="tool-group" data-reveal style="--d:0.18s">
-              <h3 class="tool-group-label">Planning &amp; docs</h3>
-              <div class="tags"><span class="tag tag-sand">Jira</span><span class="tag tag-sand">Figma</span><span class="tag tag-sand">Google Workspace</span></div>
-            </div>
-            <div class="tool-group" data-reveal style="--d:0.26s">
-              <h3 class="tool-group-label">Team &amp; communication</h3>
-              <div class="tags"><span class="tag tag-sand">Slack</span><span class="tag tag-sand">Microsoft Teams</span><span class="tag tag-sand">Zoom / Google Meet</span></div>
-            </div>
-            <div class="tool-group" data-reveal style="--d:0.34s">
-              <h3 class="tool-group-label">Code &amp; AI</h3>
-              <div class="tags"><span class="tag tag-sand">GitHub</span><span class="tag tag-sand">VS Code</span><span class="tag tag-sand">Claude</span><span class="tag tag-sand">ChatGPT</span></div>
-            </div>
-          </div>
+          <h2 id="tools-title">The tools I work with</h2>
+          <p class="muted">The everyday kit for testing, tracking and working with a remote team.</p>
         </div>
-      </div>
-    </section>
-
-    <!-- ===== QA playbook ===== -->
-    <section class="page-hero section-start" id="qa">
-      <div class="container">
-        <span class="eyebrow" data-reveal>QA playbook</span>
-        <h2 class="h-page" data-reveal style="--d:.08s">How I test, report bugs and prove it worked</h2>
-        <p class="lead" data-reveal style="--d:.16s">My testing isn't a final check before release. It starts with the requirements, and the bug report is shaped around what each team needs to fix things fast. Here's what I changed at each company, what came of it, and how I agree what &ldquo;done&rdquo; means before anything is signed off.</p>
-        <ol class="principles">
-          <li><span class="pr-num">1</span><span><strong>A test case behind every requirement,</strong> written before development starts.</span></li>
-          <li><span class="pr-num">2</span><span><strong>Acceptance criteria in the definition of done,</strong> so "finished" means the same thing to everyone.</span></li>
-          <li><span class="pr-num">3</span><span><strong>Every bug has steps, severity, priority and an owner,</strong> so nobody has to ask what happened.</span></li>
-          <li><span class="pr-num">4</span><span><strong>Test where it hurts:</strong> failure paths, reversals and boundaries.</span></li>
-        </ol>
-      </div>
-    </section>
-
-    <!-- Company stories -->
-    <section class="section-tight" id="qa-results" aria-labelledby="stories-title">
-      <div class="container">
-        <div class="section-head">
-          <h2 id="stories-title">What I changed, and what it led to</h2>
-          <p class="muted">Each story follows the same shape: the problem, what I changed, and the result.</p>
+        <div class="tool-board">
+          <article class="tool-card tc-qa" data-reveal style="--d:0.06s">
+            <header><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></span><div><h3>Testing &amp; QA</h3><p>What I test with, from APIs to real devices.</p></div><span class="tool-count">8</span></header>
+            <ul class="tool-chips"><li style="--k:0">Playwright</li><li style="--k:1">Cypress</li><li style="--k:2">JMeter</li><li style="--k:3">Postman</li><li style="--k:4">Swagger</li><li style="--k:5">BrowserStack</li><li style="--k:6">TestFlight</li><li style="--k:7">Chrome DevTools</li></ul>
+          </article>
+          <article class="tool-card tc-plan" data-reveal style="--d:0.14s">
+            <header><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></span><div><h3>Planning &amp; docs</h3><p>Where requirements, tickets and designs live.</p></div><span class="tool-count">3</span></header>
+            <ul class="tool-chips"><li style="--k:0">Jira</li><li style="--k:1">Figma</li><li style="--k:2">Google Workspace</li></ul>
+          </article>
+          <article class="tool-card tc-team" data-reveal style="--d:0.22s">
+            <header><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></span><div><h3>Team &amp; communication</h3><p>How I stay in step with remote teams.</p></div><span class="tool-count">3</span></header>
+            <ul class="tool-chips"><li style="--k:0">Slack</li><li style="--k:1">Microsoft Teams</li><li style="--k:2">Zoom / Google Meet</li></ul>
+          </article>
+          <article class="tool-card tc-code" data-reveal style="--d:0.30s">
+            <header><span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></svg></span><div><h3>Code &amp; AI</h3><p>For scripts, reviews and first drafts.</p></div><span class="tool-count">4</span></header>
+            <ul class="tool-chips"><li style="--k:0">GitHub</li><li style="--k:1">VS Code</li><li style="--k:2">Claude</li><li style="--k:3">ChatGPT</li></ul>
+          </article>
         </div>
-
-        <div class="tabs" role="tablist" aria-label="Company stories">
-          <button class="tab" role="tab" type="button" id="tab-story-softgem" aria-controls="story-softgem" aria-selected="true"><span class="tab-name">SoftGEM</span><span class="tab-meta">Payments and HR</span></button>
-          <button class="tab" role="tab" type="button" id="tab-story-loopscribe" aria-controls="story-loopscribe" aria-selected="false" tabindex="-1"><span class="tab-name">Loopscribe</span><span class="tab-meta">AI learning products</span></button>
-          <button class="tab" role="tab" type="button" id="tab-story-transparency-hub" aria-controls="story-transparency-hub" aria-selected="false" tabindex="-1"><span class="tab-name">Transparency Hub</span><span class="tab-meta">Web and mobile</span></button>
-          <button class="tab" role="tab" type="button" id="tab-story-lectie" aria-controls="story-lectie" aria-selected="false" tabindex="-1"><span class="tab-name">Lectie</span><span class="tab-meta">APIs and process</span></button>
-          <button class="tab" role="tab" type="button" id="tab-story-quales" aria-controls="story-quales" aria-selected="false" tabindex="-1"><span class="tab-name">Quales</span><span class="tab-meta">Security findings</span></button>
-        </div>
-
-        <article class="tab-panel story" id="story-softgem" role="tabpanel" aria-labelledby="tab-story-softgem" tabindex="0">
-          <div class="story-flow">
-            <div class="story-step step-problem"><h3>The problem</h3><p>Financial products where a missed defect costs money: payments, wallets, bill payments, KYC and approvals, released regularly across several products.</p></div>
-            <div class="story-step step-change"><h3>What I changed</h3><ul>
-              <li>Wrote a test case for every requirement before development started.</li>
-              <li>Tested failure and reversal paths in payment flows, not only successful transactions.</li>
-              <li>Adapted the bug report with evidence, the linked requirement and test case, transaction state, environment and device, a developer comments section and a dev status to track each fix.</li>
-              <li>Automated regression for the in-house HR system with Playwright.</li>
-              <li>Ran UAT with clients and led defect triage with developers before sign-off.</li>
-            </ul></div>
-            <div class="story-step step-result"><h3>The result</h3><ul class="results">
-              <li><span class="r-num">~30%</span><span>fewer post-release defects</span></li>
-              <li><span class="r-num">19</span><span>critical payment defects caught before production</span></li>
-              <li><span class="r-num">650+</span><span>test cases across 7 products</span></li>
-            </ul></div>
-          </div>
-        </article>
-
-        <article class="tab-panel story" id="story-loopscribe" role="tabpanel" aria-labelledby="tab-story-loopscribe" tabindex="0">
-          <div class="story-flow">
-            <div class="story-step step-problem"><h3>The problem</h3><p>Five AI-powered learning products, where bugs were being found by customers and the AI could give wrong or unexpected answers.</p></div>
-            <div class="story-step step-change"><h3>What I changed</h3><ul>
-              <li>Made acceptance criteria part of the definition of done, defined for every feature before development.</li>
-              <li>Reviewed user flows with the designer at wireframe stage, before anything was built.</li>
-              <li>Tested AI features (generated quizzes, chatbot, AI onboarding), including wrong or unexpected answers.</li>
-              <li>Ran boundary testing and recorded the results in the bug report, along with the failed acceptance criterion and the AI's input, response and expected behaviour.</li>
-            </ul></div>
-            <div class="story-step step-result"><h3>The result</h3><ul class="results">
-              <li><span class="r-num">~50%</span><span>fewer customer-reported bugs</span></li>
-              <li><span class="r-num">5</span><span>products taken from backlog to launch</span></li>
-            </ul></div>
-          </div>
-        </article>
-
-        <article class="tab-panel story" id="story-transparency-hub" role="tabpanel" aria-labelledby="tab-story-transparency-hub" tabindex="0">
-          <div class="story-flow">
-            <div class="story-step step-problem"><h3>The problem</h3><p>One tester owning all testing for a web app and a mobile app, across major releases and monthly feature releases.</p></div>
-            <div class="story-step step-change"><h3>What I changed</h3><ul>
-              <li>Designed the test cases and ran full regression before every major release.</li>
-              <li>Moved bug reporting into GitHub Issues, with clear reproduction steps and labels for platform (web or mobile) and release version.</li>
-              <li>Followed every defect through to its fix.</li>
-              <li>Reviewed user flows and proposed simpler alternatives.</li>
-            </ul></div>
-            <div class="story-step step-result"><h3>The result</h3><ul class="results">
-              <li><span class="r-num">4</span><span>major releases, each with full regression</span></li>
-              <li><span class="r-num">4</span><span>simpler user flows adopted into the product</span></li>
-              <li><span class="r-num">↓</span><span>fewer bugs reaching users with each release</span></li>
-            </ul></div>
-          </div>
-        </article>
-
-        <article class="tab-panel story" id="story-lectie" role="tabpanel" aria-labelledby="tab-story-lectie" tabindex="0">
-          <div class="story-flow">
-            <div class="story-step step-problem"><h3>The problem</h3><p>Bug triage was a two-day back-and-forth, and new testers took a long time to get up to speed.</p></div>
-            <div class="story-step step-change"><h3>What I changed</h3><ul>
-              <li>Set up a defect workflow where reproduction steps were required and every report had a clear owner.</li>
-              <li>Added a risk rating from the risk matrix used to prioritise findings at fortnightly bug-bashes.</li>
-              <li>Built a traceable test case library.</li>
-              <li>Verified API endpoints against their documented contracts before merge, using Postman and Swagger.</li>
-            </ul></div>
-            <div class="story-step step-result"><h3>The result</h3><ul class="results">
-              <li><span class="r-num">Same day</span><span>bug triage, down from two days</span></li>
-              <li><span class="r-num">&gt;50%</span><span>less onboarding time for new testers</span></li>
-              <li><span class="r-num">130</span><span>API endpoints verified before merge</span></li>
-            </ul></div>
-          </div>
-        </article>
-
-        <article class="tab-panel story" id="story-quales" role="tabpanel" aria-labelledby="tab-story-quales" tabindex="0">
-          <div class="story-flow">
-            <div class="story-step step-problem"><h3>The problem</h3><p>Social-media integrations heading for public beta, with authentication that needed testing at the API level.</p></div>
-            <div class="story-step step-change"><h3>What I changed</h3><ul>
-              <li>Tested the integrations' APIs for authentication weaknesses.</li>
-              <li>Documented every finding with reproduction steps, severity and priority.</li>
-            </ul></div>
-            <div class="story-step step-result"><h3>The result</h3><ul class="results">
-              <li><span class="r-num">3</span><span>authentication vulnerabilities found, all fixed before public beta</span></li>
-            </ul></div>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <!-- Acceptance criteria & UAT -->
-    <section class="section" id="acceptance" aria-labelledby="acc-title">
-      <div class="container">
-        <div class="section-head" data-reveal>
-          <span class="eyebrow">Acceptance criteria &amp; UAT</span>
-          <h2 id="acc-title">Agreed before the build, signed off before release</h2>
-          <p class="muted">I write acceptance criteria before development starts and make them part of the definition of done. Each criterion gets a test case, and nothing is signed off for release until user acceptance testing (UAT) has passed. At Loopscribe, this roughly halved customer-reported bugs.</p>
-        </div>
-        <ol class="ac-flow">
-          <li class="f-pm" data-reveal style="--d:0.00s"><span class="f-role">PM</span><strong>Agree the criteria</strong><span>With product owners and management, at the design and approval stage.</span></li>
-          <li class="f-qa" data-reveal style="--d:0.08s"><span class="f-role">QA</span><strong>Write the tests</strong><span>A test case for every criterion, before development starts.</span></li>
-          <li class="f-both" data-reveal style="--d:0.16s"><span class="f-role">Both</span><strong>Build and check</strong><span>Each feature is tested against its criteria as it's built.</span></li>
-          <li class="f-both" data-reveal style="--d:0.24s"><span class="f-role">Both</span><strong>Triage defects</strong><span>Severity, priority and an owner for every bug.</span></li>
-          <li class="f-both" data-reveal style="--d:0.32s"><span class="f-role">Both</span><strong>Run client UAT</strong><span>The client works through real scenarios with me.</span></li>
-          <li class="f-both" data-reveal style="--d:0.40s"><span class="f-role">Both</span><strong>Sign off</strong><span>Release only when the client agrees it's done.</span></li>
-        </ol>
-        <div class="ac-block">
-        <div class="section-head" data-reveal>
-          <h3 class="sub-h" id="ac-title">Acceptance criteria you can tick</h3>
-          <p class="muted">Pick a feature and tick each criterion as it passes. Once every criterion is met, the feature meets the definition of done and is ready for UAT.</p>
-        </div>
-        <div class="sheet-picker" role="radiogroup" aria-label="Feature" id="feature-picker" data-reveal style="--d:.1s"></div>
-        <div class="ac-card card" id="ac-card" aria-live="polite"></div>
-        <p class="example-note" style="margin-top:18px"><strong>Disclaimer:</strong>&nbsp;These features and criteria were written for this site. They contain no client names or real data. Your ticks are saved in this browser only.</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- UAT checklist -->
-    <section class="section section-alt" id="uat" aria-labelledby="uat-title">
-      <div class="container">
-        <div class="section-head" data-reveal>
-          <h2 id="uat-title">UAT sign-off checklist</h2>
-          <p class="muted">The checklist I use to run user acceptance testing with clients, from preparing the session to signing off the release. Tick items to see how close the release is to sign-off.</p>
-        </div>
-        <div class="uat-top card" data-reveal>
-          <div class="uat-status">
-            <span class="uat-label">Release status</span>
-            <strong id="uat-state">Not started</strong>
-          </div>
-          <div class="progress" role="progressbar" aria-labelledby="uat-title" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="uat-bar"><span id="uat-fill"></span></div>
-          <span class="uat-count muted" id="uat-count">0 of 0 done</span>
-          <button type="button" class="btn btn-ghost btn-sm" id="uat-reset">Reset</button>
-        </div>
-        <div class="grid grid-3 uat-groups" id="uat-groups" data-reveal style="--d:.1s"></div>
       </div>
     </section>
 
@@ -574,49 +414,166 @@
       </div>
     </section>
 
-    <!-- Education & certifications -->
-    <section class="section section-alt" aria-labelledby="edu-title">
+
+    <!-- ===== QA playbook ===== -->
+    <section class="page-hero section-start" id="qa">
+      <div class="container">
+        <span class="eyebrow" data-reveal>QA playbook</span>
+        <h2 class="h-page" data-reveal style="--d:.08s">How I test, report bugs and prove it worked</h2>
+        <p class="lead" data-reveal style="--d:.16s">My testing isn't a final check before release. It starts with the requirements, and the bug report is shaped around what each team needs to fix things fast. Here's what I changed at each company, what came of it, and how I agree what &ldquo;done&rdquo; means before anything is signed off.</p>
+        <ol class="principles">
+          <li><span class="pr-num">1</span><span><strong>A test case behind every requirement,</strong> written before development starts.</span></li>
+          <li><span class="pr-num">2</span><span><strong>Acceptance criteria in the definition of done,</strong> so "finished" means the same thing to everyone.</span></li>
+          <li><span class="pr-num">3</span><span><strong>Every bug has steps, severity, priority and an owner,</strong> so nobody has to ask what happened.</span></li>
+          <li><span class="pr-num">4</span><span><strong>Test where it hurts:</strong> failure paths, reversals and boundaries.</span></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Company stories -->
+    <section class="section-tight" id="qa-results" aria-labelledby="stories-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="stories-title">What I changed, and what it led to</h2>
+          <p class="muted">Each story follows the same shape: the problem, what I changed, and the result.</p>
+        </div>
+
+        <div class="tabs" role="tablist" aria-label="Company stories">
+          <button class="tab" role="tab" type="button" id="tab-story-softgem" aria-controls="story-softgem" aria-selected="true"><span class="tab-name">SoftGEM</span><span class="tab-meta">Payments and HR</span></button>
+          <button class="tab" role="tab" type="button" id="tab-story-loopscribe" aria-controls="story-loopscribe" aria-selected="false" tabindex="-1"><span class="tab-name">Loopscribe</span><span class="tab-meta">AI learning products</span></button>
+          <button class="tab" role="tab" type="button" id="tab-story-transparency-hub" aria-controls="story-transparency-hub" aria-selected="false" tabindex="-1"><span class="tab-name">Transparency Hub</span><span class="tab-meta">Web and mobile</span></button>
+          <button class="tab" role="tab" type="button" id="tab-story-lectie" aria-controls="story-lectie" aria-selected="false" tabindex="-1"><span class="tab-name">Lectie</span><span class="tab-meta">APIs and process</span></button>
+          <button class="tab" role="tab" type="button" id="tab-story-quales" aria-controls="story-quales" aria-selected="false" tabindex="-1"><span class="tab-name">Quales</span><span class="tab-meta">Security findings</span></button>
+        </div>
+
+        <article class="tab-panel story" id="story-softgem" role="tabpanel" aria-labelledby="tab-story-softgem" tabindex="0">
+          <div class="story-flow">
+            <div class="story-step step-problem"><h3>The problem</h3><p>Financial products where a missed defect costs money: payments, wallets, bill payments, KYC and approvals, released regularly across several products.</p></div>
+            <div class="story-step step-change"><h3>What I changed</h3><ul>
+              <li>Wrote a test case for every requirement before development started.</li>
+              <li>Tested failure and reversal paths in payment flows, not only successful transactions.</li>
+              <li>Adapted the bug report with evidence, the linked requirement and test case, transaction state, environment and device, a developer comments section and a dev status to track each fix.</li>
+              <li>Automated regression for the in-house HR system with Playwright.</li>
+              <li>Ran UAT with clients and led defect triage with developers before sign-off.</li>
+            </ul></div>
+            <div class="story-step step-result"><h3>The result</h3><ul class="results">
+              <li><span class="r-num">~30%</span><span>fewer post-release defects</span></li>
+              <li><span class="r-num">19</span><span>critical payment defects caught before production</span></li>
+              <li><span class="r-num">650+</span><span>test cases across 7 products</span></li>
+            </ul></div>
+          </div>
+        </article>
+
+        <article class="tab-panel story" id="story-loopscribe" role="tabpanel" aria-labelledby="tab-story-loopscribe" tabindex="0">
+          <div class="story-flow">
+            <div class="story-step step-problem"><h3>The problem</h3><p>Five AI-powered learning products, where bugs were being found by customers and the AI could give wrong or unexpected answers.</p></div>
+            <div class="story-step step-change"><h3>What I changed</h3><ul>
+              <li>Made acceptance criteria part of the definition of done, defined for every feature before development.</li>
+              <li>Reviewed user flows with the designer at wireframe stage, before anything was built.</li>
+              <li>Tested AI features (generated quizzes, chatbot, AI onboarding), including wrong or unexpected answers.</li>
+              <li>Ran boundary testing and recorded the results in the bug report, along with the failed acceptance criterion and the AI's input, response and expected behaviour.</li>
+            </ul></div>
+            <div class="story-step step-result"><h3>The result</h3><ul class="results">
+              <li><span class="r-num">~50%</span><span>fewer customer-reported bugs</span></li>
+              <li><span class="r-num">5</span><span>products taken from backlog to launch</span></li>
+            </ul></div>
+          </div>
+        </article>
+
+        <article class="tab-panel story" id="story-transparency-hub" role="tabpanel" aria-labelledby="tab-story-transparency-hub" tabindex="0">
+          <div class="story-flow">
+            <div class="story-step step-problem"><h3>The problem</h3><p>One tester owning all testing for a web app and a mobile app, across major releases and monthly feature releases.</p></div>
+            <div class="story-step step-change"><h3>What I changed</h3><ul>
+              <li>Designed the test cases and ran full regression before every major release.</li>
+              <li>Moved bug reporting into GitHub Issues, with clear reproduction steps and labels for platform (web or mobile) and release version.</li>
+              <li>Followed every defect through to its fix.</li>
+              <li>Reviewed user flows and proposed simpler alternatives.</li>
+            </ul></div>
+            <div class="story-step step-result"><h3>The result</h3><ul class="results">
+              <li><span class="r-num">4</span><span>major releases, each with full regression</span></li>
+              <li><span class="r-num">4</span><span>simpler user flows adopted into the product</span></li>
+              <li><span class="r-num">↓</span><span>fewer bugs reaching users with each release</span></li>
+            </ul></div>
+          </div>
+        </article>
+
+        <article class="tab-panel story" id="story-lectie" role="tabpanel" aria-labelledby="tab-story-lectie" tabindex="0">
+          <div class="story-flow">
+            <div class="story-step step-problem"><h3>The problem</h3><p>Bug triage was a two-day back-and-forth, and new testers took a long time to get up to speed.</p></div>
+            <div class="story-step step-change"><h3>What I changed</h3><ul>
+              <li>Set up a defect workflow where reproduction steps were required and every report had a clear owner.</li>
+              <li>Added a risk rating from the risk matrix used to prioritise findings at fortnightly bug-bashes.</li>
+              <li>Built a traceable test case library.</li>
+              <li>Verified API endpoints against their documented contracts before merge, using Postman and Swagger.</li>
+            </ul></div>
+            <div class="story-step step-result"><h3>The result</h3><ul class="results">
+              <li><span class="r-num">Same day</span><span>bug triage, down from two days</span></li>
+              <li><span class="r-num">&gt;50%</span><span>less onboarding time for new testers</span></li>
+              <li><span class="r-num">130</span><span>API endpoints verified before merge</span></li>
+            </ul></div>
+          </div>
+        </article>
+
+        <article class="tab-panel story" id="story-quales" role="tabpanel" aria-labelledby="tab-story-quales" tabindex="0">
+          <div class="story-flow">
+            <div class="story-step step-problem"><h3>The problem</h3><p>Social-media integrations heading for public beta, with authentication that needed testing at the API level.</p></div>
+            <div class="story-step step-change"><h3>What I changed</h3><ul>
+              <li>Tested the integrations' APIs for authentication weaknesses.</li>
+              <li>Documented every finding with reproduction steps, severity and priority.</li>
+            </ul></div>
+            <div class="story-step step-result"><h3>The result</h3><ul class="results">
+              <li><span class="r-num">3</span><span>authentication vulnerabilities found, all fixed before public beta</span></li>
+            </ul></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Acceptance criteria & UAT -->
+    <section class="section" id="acceptance" aria-labelledby="acc-title">
       <div class="container">
         <div class="section-head" data-reveal>
-          <span class="eyebrow">Learning</span>
-          <h2 id="edu-title">Education and certifications</h2>
+          <span class="eyebrow">Acceptance criteria &amp; UAT</span>
+          <h2 id="acc-title">Agreed before the build, signed off before release</h2>
+          <p class="muted">I write acceptance criteria before development starts and make them part of the definition of done. Each criterion gets a test case, and nothing is signed off for release until user acceptance testing (UAT) has passed. At Loopscribe, this roughly halved customer-reported bugs.</p>
         </div>
-        <div class="edu-grid">
-          <div class="edu card" data-reveal>
-            <span class="edu-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10 12 5 2 10l10 5 10-5Z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg>
-            </span>
-            <span class="edu-year">2023 &ndash; 2025</span>
-            <h3>M.Sc. Computing and Information Systems</h3>
-            <p>Liverpool John Moores University, UK</p>
-            <span class="edu-badge">Distinction</span>
-          </div>
-          <div class="edu card" data-reveal style="--d:.08s">
-            <span class="edu-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10 12 5 2 10l10 5 10-5Z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg>
-            </span>
-            <span class="edu-year">2018 &ndash; 2022</span>
-            <h3>B.Sc. Computer Science</h3>
-            <p>Babcock University, Ogun, Nigeria</p>
-            <span class="edu-badge">First Class</span>
-          </div>
-          <div class="edu card edu-cert" data-reveal style="--d:.16s">
-            <span class="edu-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="6"/><path d="m8.5 14-1.5 8 5-3 5 3-1.5-8"/></svg>
-            </span>
-            <span class="edu-year">2022</span>
-            <h3>ISTQB Certified Tester, Foundation Level (CTFL)</h3>
-            <p>International Software Testing Qualifications Board</p>
-          </div>
-          <div class="edu card edu-cert" data-reveal style="--d:.24s">
-            <span class="edu-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="6"/><path d="m8.5 14-1.5 8 5-3 5 3-1.5-8"/></svg>
-            </span>
-            <span class="edu-year">2026</span>
-            <h3>IT Project Management</h3>
-            <p>Kennedia Consulting Limited</p>
-          </div>
+        <ol class="ac-flow">
+          <li class="f-pm" data-reveal style="--d:0.00s"><span class="f-role">PM</span><strong>Agree the criteria</strong><span>With product owners and management, at the design and approval stage.</span></li>
+          <li class="f-qa" data-reveal style="--d:0.08s"><span class="f-role">QA</span><strong>Write the tests</strong><span>A test case for every criterion, before development starts.</span></li>
+          <li class="f-both" data-reveal style="--d:0.16s"><span class="f-role">Both</span><strong>Build and check</strong><span>Each feature is tested against its criteria as it's built.</span></li>
+          <li class="f-both" data-reveal style="--d:0.24s"><span class="f-role">Both</span><strong>Triage defects</strong><span>Severity, priority and an owner for every bug.</span></li>
+          <li class="f-both" data-reveal style="--d:0.32s"><span class="f-role">Both</span><strong>Run client UAT</strong><span>The client works through real scenarios with me.</span></li>
+          <li class="f-both" data-reveal style="--d:0.40s"><span class="f-role">Both</span><strong>Sign off</strong><span>Release only when the client agrees it's done.</span></li>
+        </ol>
+        <div class="ac-block">
+        <div class="section-head" data-reveal>
+          <h3 class="sub-h" id="ac-title">Acceptance criteria you can tick</h3>
+          <p class="muted">Pick a feature and tick each criterion as it passes. Once every criterion is met, the feature meets the definition of done and is ready for UAT.</p>
         </div>
+        <div class="sheet-picker" role="radiogroup" aria-label="Feature" id="feature-picker" data-reveal style="--d:.1s"></div>
+        <div class="ac-card card" id="ac-card" aria-live="polite"></div>
+        <p class="example-note" style="margin-top:18px"><strong>Disclaimer:</strong>&nbsp;These features and criteria were written for this site. They contain no client names or real data. Your ticks are saved in this browser only.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- UAT checklist -->
+    <section class="section section-alt" id="uat" aria-labelledby="uat-title">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <h2 id="uat-title">UAT sign-off checklist</h2>
+          <p class="muted">The checklist I use to run user acceptance testing with clients, from preparing the session to signing off the release. Tick items to see how close the release is to sign-off.</p>
+        </div>
+        <div class="uat-top card" data-reveal>
+          <div class="uat-status">
+            <span class="uat-label">Release status</span>
+            <strong id="uat-state">Not started</strong>
+          </div>
+          <div class="progress" role="progressbar" aria-labelledby="uat-title" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="uat-bar"><span id="uat-fill"></span></div>
+          <span class="uat-count muted" id="uat-count">0 of 0 done</span>
+          <button type="button" class="btn btn-ghost btn-sm" id="uat-reset">Reset</button>
+        </div>
+        <div class="grid grid-3 uat-groups" id="uat-groups" data-reveal style="--d:.1s"></div>
       </div>
     </section>
 
