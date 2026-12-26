@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Jessica Oyakhilome · Technical Project Manager & QA Engineer</title>
-  <meta name="claude:search" content="One-page portfolio for a Technical Project Manager and QA Engineer: introduction, PM and QA merge track, tools, QA playbook with company results, tickable acceptance criteria and a UAT checklist, PM playbook with company results, project stages and a two-view tracker, experience timeline, education, and contact with CVs. Light and dark mode.">
-  <meta name="description" content="Jessica Oyakhilome: Technical Project Manager and QA Engineer. How I test and agree what done means, how I run delivery, my experience, and how to get in touch.">
+  <meta name="claude:search" content="One-page portfolio for a Technical Project Manager and QA Engineer: introduction, PM and QA merge track, tools, QA playbook with company results, tickable acceptance criteria and a UAT checklist, experience timeline, education, and contact with CVs. Light and dark mode.">
+  <meta name="description" content="Jessica Oyakhilome: Technical Project Manager and QA Engineer. How I test and agree what done means, my experience, and how to get in touch.">
   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
   <meta name="theme-color" content="#FAF6EF">
@@ -14,7 +14,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Jessica Oyakhilome">
   <meta property="og:title" content="Jessica Oyakhilome · Technical Project Manager & QA Engineer">
-  <meta property="og:description" content="Jessica Oyakhilome: Technical Project Manager and QA Engineer. How I test and agree what done means, how I run delivery, my experience, and how to get in touch.">
+  <meta property="og:description" content="Jessica Oyakhilome: Technical Project Manager and QA Engineer. How I test and agree what done means, my experience, and how to get in touch.">
   <meta property="og:image" content="https://jam-jam200.github.io/images/og-image.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -37,7 +37,6 @@
   <script src="js/home.js" defer></script>
   <script src="js/tabs.js" defer></script>
   <script src="js/acceptance.js" defer></script>
-  <script src="js/pm.js" defer></script>
   <script src="js/experience.js" defer></script>
   <script src="js/contact.js" defer></script>
   <script src="js/navspy.js" defer></script>
@@ -54,7 +53,6 @@
       <nav class="site-nav" id="site-nav" aria-label="Main">
         <ul>
           <li><a href="#qa">QA playbook</a></li>
-          <li><a href="#pm">PM playbook</a></li>
           <li><a href="#experience">Experience</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
@@ -391,120 +389,6 @@
           <button type="button" class="btn btn-ghost btn-sm" id="uat-reset">Reset</button>
         </div>
         <div class="grid grid-3 uat-groups" id="uat-groups" data-reveal style="--d:.1s"></div>
-      </div>
-    </section>
-
-    <!-- ===== PM playbook ===== -->
-    <section class="page-hero section-start" id="pm">
-      <div class="container">
-        <span class="eyebrow" data-reveal>PM playbook</span>
-        <h2 class="h-page" data-reveal style="--d:.08s">How I run delivery, from first idea to release</h2>
-        <p class="lead" data-reveal style="--d:.16s">I&rsquo;ve run projects in startups, mostly remote, where the team is small and nobody has time to guess what&rsquo;s going on. So I keep it simple: agree the plan before anyone builds, make sure every blocker has an owner, and show progress through working software instead of status updates. Here&rsquo;s how that works in practice.</p>
-        <ol class="principles">
-          <li data-reveal style="--d:.20s"><span class="pr-num">1</span><span><strong>Nothing gets built until it&rsquo;s been designed and approved,</strong> with product owners and management.</span></li>
-          <li data-reveal style="--d:.26s"><span class="pr-num">2</span><span><strong>Every blocker has an owner</strong> before the day starts.</span></li>
-          <li data-reveal style="--d:.32s"><span class="pr-num">3</span><span><strong>Progress is shown, not described:</strong> a weekly demo of working software.</span></li>
-          <li data-reveal style="--d:.38s"><span class="pr-num">4</span><span><strong>Report what shipped, what slipped and why,</strong> so the numbers can be trusted.</span></li>
-        </ol>
-      </div>
-    </section>
-
-
-    <!-- Results by company -->
-    <section class="section-tight" id="pm-results" aria-labelledby="pm-stories-title">
-      <div class="container">
-        <div class="section-head" data-reveal>
-          <h2 id="pm-stories-title">What I changed, and what it led to</h2>
-          <p class="muted">The same shape as my QA stories: the problem, what I changed, and the result.</p>
-        </div>
-
-        <div class="tabs" role="tablist" aria-label="Company stories" data-reveal>
-          <button class="tab" role="tab" type="button" id="tab-pm-softgem" aria-controls="pm-softgem" aria-selected="true"><span class="tab-name">SoftGEM</span><span class="tab-meta">Reporting and delivery</span></button>
-          <button class="tab" role="tab" type="button" id="tab-pm-loopscribe" aria-controls="pm-loopscribe" aria-selected="false" tabindex="-1"><span class="tab-name">Loopscribe</span><span class="tab-meta">Five products launched</span></button>
-        </div>
-
-        <article class="tab-panel story" id="pm-softgem" role="tabpanel" aria-labelledby="tab-pm-softgem" tabindex="0">
-          <div class="story-flow">
-            <div class="story-step step-problem"><h3>The problem</h3><p>Weekly reporting was disputed. Management couldn&rsquo;t rely on the status they were given, and the cause of a delay wasn&rsquo;t always clear.</p></div>
-            <div class="story-step step-change"><h3>What I changed</h3><ul>
-              <li>Introduced a weekly delivery report: what shipped, what slipped and why.</li>
-              <li>Added a weekly demo of working software.</li>
-              <li>Set up project trackers that show each developer their own work, and give management an accurate status for each project, including the cause of any delay.</li>
-              <li>Own the design and approval stage every project passes through before development.</li>
-              <li>Lead daily standups and sprint planning.</li>
-            </ul></div>
-            <div class="story-step step-result"><h3>The result</h3><ul class="results">
-              <li><span class="r-num">Trusted</span><span>weekly reporting, where it used to be disputed</span></li>
-              <li><span class="r-num">5</span><span>projects through design and approval to date</span></li>
-              <li><span class="r-num">~30%</span><span>fewer post-release defects</span></li>
-            </ul></div>
-          </div>
-        </article>
-
-        <article class="tab-panel story" id="pm-loopscribe" role="tabpanel" aria-labelledby="tab-pm-loopscribe" tabindex="0" hidden>
-          <div class="story-flow">
-            <div class="story-step step-problem"><h3>The problem</h3><p>A startup with five AI-powered learning products to get from backlog to launch, and bugs that customers were finding first.</p></div>
-            <div class="story-step step-change"><h3>What I changed</h3><ul>
-              <li>Led the product research and competitive analysis that shaped each product before it was built.</li>
-              <li>Planned and ran the sprints from backlog to launch.</li>
-              <li>Reviewed user flows with the UI designer at wireframe stage.</li>
-              <li>Made acceptance criteria part of the definition of done.</li>
-              <li>Hosted weekly demos, so the founder and team tracked progress through working software.</li>
-            </ul></div>
-            <div class="story-step step-result"><h3>The result</h3><ul class="results">
-              <li><span class="r-num">5</span><span>products launched: MedScroll, Podcasts, Clinical Exams, Slides and Nexus</span></li>
-              <li><span class="r-num">~50%</span><span>fewer customer-reported bugs</span></li>
-              <li><span class="r-num">Earlier</span><span>design problems caught before development</span></li>
-            </ul></div>
-          </div>
-        </article>
-
-      </div>
-    </section>
-
-    <!-- Lifecycle -->
-    <section class="section section-alt" id="lifecycle" aria-labelledby="life-title">
-      <div class="container">
-        <div class="section-head" data-reveal>
-          <h2 id="life-title">How a project runs, from idea to release</h2>
-          <p class="muted">Every project passes through the same stages. Click a stage to see what I do there, and what has to be true before it moves on.</p>
-        </div>
-        <div class="life" data-reveal>
-          <ol class="life-steps" id="life-steps" role="tablist" aria-label="Project stages"></ol>
-          <div class="life-panel" id="life-panel" role="tabpanel" aria-live="polite"></div>
-        </div>
-        <div class="rhythm" data-reveal>
-          <h3 class="sub-h">The rhythm that keeps it moving</h3>
-          <div class="rhythm-grid">
-            <div class="rhythm-item"><span class="rh-when">Every day</span><strong>Daily standup</strong><span>Priorities set, and every blocker has an owner.</span></div>
-            <div class="rhythm-item"><span class="rh-when">Every sprint</span><strong>Sprint planning</strong><span>Work broken into tasks, each with acceptance criteria.</span></div>
-            <div class="rhythm-item"><span class="rh-when">Every week</span><strong>Demo</strong><span>Working software, not slides.</span></div>
-            <div class="rhythm-item"><span class="rh-when">Every week</span><strong>Delivery report</strong><span>What shipped, what slipped and why.</span></div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Project tracker -->
-    <section class="section" id="tracker" aria-labelledby="tracker-title">
-      <div class="container">
-        <div class="section-head" data-reveal>
-          <h2 id="tracker-title">One tracker, two views</h2>
-          <p class="muted">The same tracker answers two different questions. A developer sees their own work. Management sees each project&rsquo;s status, and the cause of any delay. Switch between them below.</p>
-        </div>
-        <p class="example-note" data-reveal><strong>Disclaimer:</strong>&nbsp;example projects and people, made up to show the format.</p>
-        <div class="tracker" data-reveal>
-          <div class="tracker-bar">
-            <div class="seg" role="radiogroup" aria-label="Tracker view" id="tr-view">
-              <button type="button" role="radio" aria-checked="true" data-view="dev">Developer view</button>
-              <button type="button" role="radio" aria-checked="false" data-view="mgmt">Management view</button>
-            </div>
-            <label class="tr-who" id="tr-who-wrap">Viewing as
-              <select id="tr-who"></select>
-            </label>
-          </div>
-          <div id="tr-body" aria-live="polite"></div>
-        </div>
       </div>
     </section>
 
