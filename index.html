@@ -41,6 +41,7 @@
   <script src="js/contact.js" defer></script>
   <script src="js/navspy.js" defer></script>
   <script src="js/effects.js" defer></script>
+  <script src="js/bughunt.js" defer></script>
 </head>
 <body id="top">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -53,7 +54,7 @@
       <nav class="site-nav" id="site-nav" aria-label="Main">
         <ul>
           <li><a href="#tools">Tools</a></li>
-          <li><a href="#experience">Experience</a></li>
+          <li id="nav-xp"><a href="#experience">Experience</a></li>
           <li><a href="#qa">QA playbook</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
@@ -80,12 +81,12 @@
       <div class="container hero-grid">
         <div>
           <p class="hello" data-reveal>Hi, I'm <span class="signature">Jessica Oyakhilome</span></p>
-          <h1 class="motto" data-reveal style="--d:.08s">I make sure what ships <span class="brush">actually works.</span></h1>
+          <h1 class="motto" data-reveal style="--d:.08s">I make sure what ships <span class="brush">actually <span data-bug="typo">works.</span></span></h1>
           <p class="hero-role" data-reveal style="--d:.16s">
             <span class="qa">QA Engineer</span>
           </p>
           <p class="lead lead-human" data-reveal style="--d:.24s">
-            4 years of testing software.<br>
+            <span data-bug="nan">4</span> years of testing software.<br>
             Web, mobile, APIs and AI features.<br>
             I start with the requirements, not the finished build,<br>so problems are caught while they&rsquo;re still cheap to fix.
           </p>
@@ -96,8 +97,10 @@
           </ul>
           <div class="hero-actions" data-reveal style="--d:.44s">
             <a class="btn btn-primary" href="#experience">See my work</a>
-            <a class="btn btn-ghost" href="#contact">Get in touch</a>
+            <a class="btn btn-ghost" href="#contact" data-bug="contrast">Get in touch</a>
+            <button type="button" class="btn break-btn" id="break-btn" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2l1.9 1.9M16 2l-1.9 1.9M9 7.1V6a3 3 0 1 1 6 0v1.1"/><path d="M12 20c-3.3 0-6-2.7-6-6v-3a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v3c0 3.3-2.7 6-6 6zM12 20v-9M6.5 9C4.6 8.8 3 7.2 3 5.2M6 13H2M3 21c0-2.1 1.7-3.8 3.8-4M20.97 5c0 2.1-1.6 3.8-3.5 4M22 13h-4M17.2 17c2.1.1 3.8 1.9 3.8 4"/></svg>Break this page</button>
           </div>
+          <p class="break-note" id="break-note" hidden>Plants five bugs for you to find. Each one you catch gets a proper bug report.</p>
         </div>
 
         <div class="photo-frame" data-reveal data-tilt style="--d:.2s">
@@ -109,7 +112,7 @@
             <!-- Add your photo at images/jessica.jpg. Until then the placeholder above shows. -->
             <img src="images/jessica.jpg" alt="Portrait of Jessica Oyakhilome" onerror="this.remove()">
           </div>
-          <span class="status-chip"><span class="dot" aria-hidden="true"></span>Available for new roles</span>
+          <span class="status-chip"><span class="dot" aria-hidden="true"></span><span>Available for <span data-bug="undefined">new roles</span></span></span>
         </div>
       </div>
     </section>
@@ -427,6 +430,25 @@
     </section>
 
     <!-- Company stories -->
+    <section class="caught-band" id="results" aria-labelledby="results-title">
+      <div class="container">
+        <h2 id="results-title" data-reveal>Fewer bugs reach the customer</h2>
+        <div class="caught-grid">
+          <div class="caught" data-reveal>
+            <p><strong data-count="19">19</strong> critical payment defects caught before production at SoftGEM</p>
+            <div class="gate" aria-hidden="true"><div class="gate-bugs" id="gate-bugs"></div><span class="gate-label">Production</span></div>
+          </div>
+          <dl class="caught-figures">
+            <div data-reveal><dt>~30%</dt><dd>fewer post-release defects <em>SoftGEM</em></dd></div>
+            <div data-reveal style="--d:.06s"><dt>~50%</dt><dd>fewer customer-reported bugs <em>Loopscribe</em></dd></div>
+            <div data-reveal style="--d:.12s"><dt>Same day</dt><dd>bug triage, down from two days <em>Lectie</em></dd></div>
+            <div data-reveal style="--d:.18s"><dt>650+</dt><dd>test cases across 7 products <em>SoftGEM</em></dd></div>
+            <div data-reveal style="--d:.24s"><dt>130</dt><dd>API endpoints verified before merge <em>Lectie</em></dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
     <section class="section-tight" id="qa-results" aria-labelledby="stories-title">
       <div class="container">
         <div class="section-head">
@@ -628,6 +650,16 @@
       </div>
     </section>
   </main>
+
+  <aside class="dock" id="dock" aria-label="Bug hunt" hidden>
+    <div class="dock-bar">
+      <strong id="dock-count"></strong>
+      <button type="button" class="btn btn-ghost btn-sm" id="hint">Hint</button>
+      <button type="button" class="btn btn-primary btn-sm" id="stop">Fix everything</button>
+    </div>
+    <p id="dock-msg" role="status"></p>
+    <div id="report" tabindex="-1"></div>
+  </aside>
 
   <footer class="site-footer">
     <div class="container footer-inner">

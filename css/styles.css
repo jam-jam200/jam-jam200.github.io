@@ -59,6 +59,7 @@
 
 html { scroll-behavior: smooth; }
 
+html, body { overflow-x: clip; }
 body {
   margin: 0;
   font-family: var(--font);
@@ -1627,3 +1628,65 @@ main section[id], #top { scroll-margin-top: 76px; }
 .stats-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 @media (max-width: 640px) { .stats-3 { grid-template-columns: 1fr; } }
 .cv-single { grid-template-columns: minmax(0, 640px); }
+
+/* ===== Bug hunt: Break this page ===== */
+.break-btn { background: var(--sand); color: var(--sand-text); border-color: var(--sand-strong); transform: rotate(-2deg); transition: transform .25s cubic-bezier(.2,.7,.2,1), box-shadow .25s, background-color .2s; }
+.break-btn:hover { transform: rotate(1.5deg) scale(1.04); box-shadow: 0 8px 20px -10px rgba(138, 110, 59, .6); background: var(--sand-strong); color: #2b2210; }
+.break-btn:disabled { opacity: .55; cursor: default; transform: none; box-shadow: none; }
+[data-theme="dark"] .break-btn:hover { color: #1c170c; }
+.break-note { margin-top: 12px; font-size: .88rem; color: var(--text-muted); }
+.dock { position: fixed; z-index: 60; right: 20px; bottom: 20px; width: min(420px, calc(100vw - 40px)); max-height: 72svh; overflow: auto; background: var(--surface); color: var(--text); border: 1px solid var(--border); border-top: 4px solid var(--accent); border-radius: var(--radius); box-shadow: 0 24px 48px -20px rgba(31, 42, 58, .45); padding: 16px 18px 18px; animation: dockIn .35s cubic-bezier(.2,.7,.2,1); }
+@keyframes dockIn { from { opacity: 0; transform: translateY(16px); } }
+.dock-bar { display: flex; align-items: center; gap: 8px; }
+.dock-bar strong { margin-right: auto; font-size: 1rem; }
+#dock-msg { margin: 8px 0 0; color: var(--text-muted); font-size: .92rem; }
+#report:focus { outline: none; }
+#report:not(:empty) { margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--border); animation: dockIn .3s ease; }
+#report h3 { font-size: 1rem; margin: 0 0 10px; line-height: 1.35; }
+.bug-id { display: inline-block; font-size: .75rem; font-weight: 700; padding: 2px 8px; border-radius: 999px; background: var(--accent-soft); color: var(--accent-strong); margin-right: 4px; vertical-align: 1px; }
+#report dl { display: grid; grid-template-columns: 5.4rem minmax(0, 1fr); gap: 5px 12px; margin: 0; font-size: .9rem; line-height: 1.4; }
+#report dt { color: var(--text-muted); }
+#report dd { margin: 0; }
+.sev { display: inline-block; font-size: .78rem; font-weight: 700; padding: 1px 8px; border-radius: 999px; }
+.sev-major { background: var(--danger-soft); color: var(--danger); }
+.sev-minor { background: var(--warn-soft); color: var(--warn); }
+.sev-fixed { background: var(--success-soft); color: var(--success); }
+#report .go { margin-top: 14px; }
+.hunting [data-bug] { cursor: pointer; }
+.hunting .low { color: #E2DACB !important; border-color: #EEE7DA !important; background: transparent !important; }
+[data-theme="dark"] .hunting .low { color: #26303F !important; border-color: #222B39 !important; }
+.hinted { outline: 3px dashed var(--danger) !important; outline-offset: 6px; border-radius: 4px; }
+.squash { animation: squash .6s ease; border-radius: 4px; }
+@keyframes squash { 30% { background: var(--success-soft); } }
+
+/* ===== Fewer bugs reach the customer ===== */
+.caught-band { background: #24395C; color: #fff; padding: clamp(64px, 8vw, 104px) 0; }
+[data-theme="dark"] .caught-band { background: #1B2A44; }
+.caught-band h2 { color: #fff; font-size: clamp(2rem, 4.4vw, 3.2rem); letter-spacing: -.02em; margin: 0; }
+.caught-grid { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: clamp(36px, 6vw, 80px); margin-top: clamp(32px, 4vw, 52px); }
+.caught { display: flex; flex-direction: column; }
+.caught p { display: flex; align-items: flex-end; gap: 18px; margin: 0; font-size: 1.15rem; line-height: 1.35; color: #DCE4F1; }
+.caught strong { flex: none; font-size: clamp(5.5rem, 12vw, 9.5rem); line-height: .78; font-weight: 800; letter-spacing: -.04em; color: #E8D3A6; }
+.gate { position: relative; flex: 1; min-height: 160px; margin-top: 36px; padding-right: 124px; border-bottom: 2px solid rgba(255,255,255,.3); }
+.gate::after { content: ""; position: absolute; right: 104px; top: 0; bottom: 0; width: 6px; border-radius: 3px; background: #E8D3A6; }
+.gate-label { position: absolute; right: 0; bottom: 12px; font-size: .9rem; color: #DCE4F1; }
+.gate-bugs { height: 100%; display: flex; flex-wrap: wrap-reverse; justify-content: flex-end; align-content: flex-start; gap: 8px; padding-bottom: 8px; }
+.gate-bugs svg { width: clamp(26px, 3vw, 40px); height: auto; fill: #fff; transition: fill .2s, transform .25s; }
+.motion .gate-bugs svg { opacity: 0; transform: translateX(-60px); }
+.motion .caught.in .gate-bugs svg { opacity: 1; transform: none; transition: opacity .4s, transform .6s cubic-bezier(.2,.7,.2,1), fill .2s; transition-delay: calc(var(--i) * 55ms + .2s); }
+.motion .caught.in .gate-bugs svg:hover, .gate-bugs svg:hover { fill: #E8D3A6; transform: translateY(-4px) rotate(-10deg); transition-delay: 0s; }
+.caught-figures { margin: 0; }
+.caught-figures > div { display: grid; grid-template-columns: minmax(0, 10rem) minmax(0, 1fr); gap: 18px; align-items: center; padding: 14px 0; border-top: 1px solid rgba(255,255,255,.2); }
+.caught-figures > div:last-child { border-bottom: 1px solid rgba(255,255,255,.2); }
+.caught-figures dt { font-size: clamp(1.9rem, 3vw, 2.6rem); font-weight: 800; letter-spacing: -.03em; line-height: 1; white-space: nowrap; color: #fff; }
+.caught-figures dd { margin: 0; color: #DCE4F1; }
+.caught-figures em { display: block; font-style: normal; font-size: .88rem; color: #E8D3A6; }
+@media (max-width: 760px) {
+  .caught-grid { grid-template-columns: 1fr; }
+  .gate { padding-right: 100px; } .gate::after { right: 82px; }
+  .dock { right: 12px; bottom: 12px; width: calc(100vw - 24px); max-height: 58svh; }
+}
+@media (max-width: 420px) { .caught-figures > div { grid-template-columns: minmax(0, 7.6rem) minmax(0, 1fr); gap: 12px; } .caught-figures dt { font-size: 1.8rem; } }
+@media (prefers-reduced-motion: reduce) { .motion .gate-bugs svg { opacity: 1; transform: none; } .dock, #report:not(:empty), .squash { animation: none; } }
+@media print { .break-btn, .break-note, .dock { display: none !important; } }
+.dock [hidden], .hero-actions [hidden] { display: none !important; }
