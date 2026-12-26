@@ -1626,3 +1626,4 @@ main section[id], #top { scroll-margin-top: 76px; }
 .tools-section .section-head .muted { margin-top: 0; }
 .stats-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 @media (max-width: 640px) { .stats-3 { grid-template-columns: 1fr; } }
+.cv-single { grid-template-columns: minmax(0, 640px); }
