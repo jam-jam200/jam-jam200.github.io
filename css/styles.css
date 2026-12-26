@@ -1617,3 +1617,10 @@ main section[id], #top { scroll-margin-top: 76px; }
   .tool-board { grid-template-columns: 1fr; }
   .tool-card.tc-qa { grid-column: span 1; }
 }
+
+/* Section titles bigger than the tagline under them */
+.section-title { font-size: clamp(2.2rem, 5vw, 3.2rem); font-weight: 750; letter-spacing: -0.025em; margin: 0 0 .15em; }
+.tagline { font-size: clamp(1.15rem, 2.2vw, 1.45rem); font-weight: 600; line-height: 1.35; color: var(--accent-strong); margin: 0 0 .7em; }
+[data-theme="dark"] .tagline { color: var(--accent); }
+.tools-section.section-start { padding-top: 88px; }
+.tools-section .section-head .muted { margin-top: 0; }
