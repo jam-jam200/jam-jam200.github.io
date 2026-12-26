@@ -1555,3 +1555,10 @@ main section[id] { scroll-margin-top: var(--tabs-offset, 140px); }
 .tz-foot { margin: 0; }
 @media (max-width: 760px) { .tz { grid-template-columns: 1fr; } .tz-now { border-right: 0; padding-right: 0; border-bottom: 1px solid var(--border); padding-bottom: 16px; } }
 .looking-for + .hero-actions { margin-top: 20px; }
+
+/* ===== One-page layout ===== */
+.h-page { font-size: clamp(2rem, 4.5vw, 3rem); font-weight: 700; margin-bottom: .3em; }
+main section[id], #top { scroll-margin-top: 76px; }
+.section-start { border-top: 1px solid var(--border); padding-top: 88px; }
+.site-nav a[aria-current="true"] { color: var(--accent-strong); background: var(--accent-soft); }
+[data-theme="dark"] .site-nav a[aria-current="true"] { color: var(--accent); }
