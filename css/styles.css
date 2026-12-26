@@ -1690,3 +1690,7 @@ main section[id], #top { scroll-margin-top: 76px; }
 @media (prefers-reduced-motion: reduce) { .motion .gate-bugs svg { opacity: 1; transform: none; } .dock, #report:not(:empty), .squash { animation: none; } }
 @media print { .break-btn, .break-note, .dock { display: none !important; } }
 .dock [hidden], .hero-actions [hidden] { display: none !important; }
+/* Figures: the number column fits its widest entry, so "Same day" never overlaps */
+.caught-figures { display: grid; grid-template-columns: max-content minmax(0, 1fr); column-gap: 28px; }
+.caught-figures > div { grid-column: 1 / -1; grid-template-columns: subgrid; gap: 0; column-gap: 28px; }
+@media (max-width: 420px) { .caught-figures { column-gap: 16px; } .caught-figures > div { grid-template-columns: subgrid; column-gap: 16px; } }
