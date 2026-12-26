@@ -373,3 +373,5 @@ footer{display:flex;justify-content:space-between;gap:20px;margin-top:clamp(56px
 .figures>div{grid-column:1/-1;grid-template-columns:subgrid;gap:0;column-gap:28px}
 @media(max-width:420px){.figures{column-gap:16px}.figures>div{grid-template-columns:subgrid;column-gap:16px}}
 @media(max-width:560px){.who span{display:inline-block;margin:6px 0 0;line-height:1.35}}
+.mark-tile{display:grid;place-items:center;width:42px;height:42px;border-radius:10px;background:var(--ink);color:var(--bg);font-weight:700;font-size:1rem;letter-spacing:.02em;transition:transform .25s var(--ease),background-color .2s,color .2s}
+.mark:hover .mark-tile{transform:rotate(-6deg);background:var(--gold);color:var(--navy)}
