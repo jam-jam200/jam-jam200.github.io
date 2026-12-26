@@ -76,7 +76,7 @@
           '<input type="checkbox" id="' + inputId + '" data-key="' + key + '"' + (on ? " checked" : "") + '>' +
           '<label for="' + inputId + '"><span class="ac-id">' + esc(a.id) + '</span>' +
           '<span class="gwt"><span class="kw">Given</span> ' + esc(a.g) + ', <span class="kw">when</span> ' + esc(a.w) + ', <span class="kw">then</span> ' + esc(a.t) + '.</span></label>' +
-          (a.tc ? '<a class="tc-link" href="#test-cases" title="Go to this test case in the library">' + esc(a.tc) + '</a>' : '<span class="tc-link none" title="Checked during UAT">UAT</span>') +
+          (a.tc ? '<span class="tc-link" title="Checked by a test case">Test case</span>' : '<span class="tc-link none" title="Checked during UAT">UAT</span>') +
           "</li>";
       }).join("") + "</ul>";
 

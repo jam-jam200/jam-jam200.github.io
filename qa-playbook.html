@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>QA playbook · Jessica Oyakhilome</title>
-  <meta name="claude:search" content="QA playbook page for a QA Engineer and Technical Project Manager. Visitors read problem, change and result stories per company, switch between companies to see how the bug report sheet was adapted, move a dev status tracker, search and filter example test cases, and view a traceability matrix and test documentation outlines. Calm blue and sand design.">
-  <meta name="description" content="How Jessica Oyakhilome tests, reports bugs and documents quality, with company stories, an adapted bug report for each company, example test cases and test documentation.">
+  <meta name="claude:search" content="QA playbook page for a QA Engineer and Technical Project Manager. Visitors read problem, change and result stories per company, tick example acceptance criteria for sample features, and work through a UAT sign-off checklist.">
+  <meta name="description" content="How Jessica Oyakhilome tests and agrees what done means: results by company, example acceptance criteria you can tick, and a UAT sign-off checklist.">
   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
   <meta name="theme-color" content="#FAF6EF">
@@ -14,7 +14,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Jessica Oyakhilome">
   <meta property="og:title" content="QA playbook · Jessica Oyakhilome">
-  <meta property="og:description" content="How Jessica Oyakhilome tests, reports bugs and documents quality, with company stories, an adapted bug report for each company, example test cases and test documentation.">
+  <meta property="og:description" content="How Jessica Oyakhilome tests and agrees what done means: results by company, example acceptance criteria you can tick, and a UAT sign-off checklist.">
   <meta property="og:image" content="https://jam-jam200.github.io/images/og-image.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -35,7 +35,6 @@
   <link rel="stylesheet" href="css/styles.css">
   <script src="js/main.js" defer></script>
   <script src="js/tabs.js" defer></script>
-  <script src="js/playbook.js" defer></script>
   <script src="js/acceptance.js" defer></script>
   <script src="js/pagetabs.js" defer></script>
   <script src="js/effects.js" defer></script>
@@ -90,9 +89,6 @@
     <nav class="page-tabs" aria-label="On this page">
       <div class="container"><div class="page-tabs-inner">
         <a href="#results">Results by company</a>
-        <a href="#bug-sheet">Bug reports</a>
-        <a href="#test-cases">Test cases</a>
-        <a href="#docs">Documentation</a>
         <a href="#acceptance">Acceptance criteria</a>
         <a href="#uat">UAT checklist</a>
       </div></div>
@@ -130,7 +126,6 @@
               <li><span class="r-num">650+</span><span>test cases across 7 products</span></li>
             </ul></div>
           </div>
-          <a class="story-link" href="#bug-sheet" data-company="softgem">See the SoftGEM bug report →</a>
         </article>
 
         <article class="tab-panel story" id="story-loopscribe" role="tabpanel" aria-labelledby="tab-story-loopscribe" tabindex="0">
@@ -147,7 +142,6 @@
               <li><span class="r-num">5</span><span>products taken from backlog to launch</span></li>
             </ul></div>
           </div>
-          <a class="story-link" href="#bug-sheet" data-company="loopscribe">See the Loopscribe bug report →</a>
         </article>
 
         <article class="tab-panel story" id="story-transparency-hub" role="tabpanel" aria-labelledby="tab-story-transparency-hub" tabindex="0">
@@ -165,7 +159,6 @@
               <li><span class="r-num">↓</span><span>fewer bugs reaching users with each release</span></li>
             </ul></div>
           </div>
-          <a class="story-link" href="#bug-sheet" data-company="transparency-hub">See the Transparency Hub bug report →</a>
         </article>
 
         <article class="tab-panel story" id="story-lectie" role="tabpanel" aria-labelledby="tab-story-lectie" tabindex="0">
@@ -183,7 +176,6 @@
               <li><span class="r-num">130</span><span>API endpoints verified before merge</span></li>
             </ul></div>
           </div>
-          <a class="story-link" href="#bug-sheet" data-company="lectie">See the Lectie bug report →</a>
         </article>
 
         <article class="tab-panel story" id="story-quales" role="tabpanel" aria-labelledby="tab-story-quales" tabindex="0">
@@ -198,72 +190,6 @@
             </ul></div>
           </div>
         </article>
-      </div>
-    </section>
-
-    <!-- Bug report sheet -->
-    <section class="section section-alt" id="bug-sheet" aria-labelledby="bug-title">
-      <div class="container">
-        <div class="section-head">
-          <h2 id="bug-title">One bug report, adapted for each company</h2>
-          <p class="muted">Every report I write has the basics: steps, expected and actual results, severity and priority. On top of that, I add the fields each team needed. Pick a company to see its version. Highlighted fields are the ones I added there.</p>
-        </div>
-        <div class="sheet-picker" role="radiogroup" aria-label="Company" id="sheet-picker"></div>
-        <div class="sheet-layout">
-          <div class="bug-sheet" id="bug-sheet-card" aria-live="polite"></div>
-          <aside class="sheet-notes" id="sheet-notes"></aside>
-        </div>
-        <p class="example-note" style="margin-top:18px"><strong>Disclaimer:</strong>&nbsp;These bugs were written for this site to show the format. They aren't real reports and contain no client data.</p>
-      </div>
-    </section>
-
-    <!-- Test case library -->
-    <section class="section" id="test-cases" aria-labelledby="tc-title">
-      <div class="container">
-        <div class="section-head">
-          <h2 id="tc-title">Example test cases</h2>
-          <p class="muted">A sample of the kinds of cases I write, from happy paths to the failure paths that matter most. Search, filter and open any case to see its steps. All examples are generic, with no client names or real data.</p>
-        </div>
-        <div class="tc-controls">
-          <label class="search">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
-            <span class="visually-hidden">Search test cases</span>
-            <input type="search" id="tc-search" placeholder="Search, e.g. reversal, KYC, boundary">
-          </label>
-          <div class="filter-row" id="tc-areas" role="group" aria-label="Filter by area"></div>
-          <div class="filter-row" id="tc-types" role="group" aria-label="Filter by type"></div>
-        </div>
-        <p class="tc-count muted" id="tc-count" aria-live="polite"></p>
-        <div class="tc-list" id="tc-list"></div>
-      </div>
-    </section>
-
-    <!-- Test documentation -->
-    <section class="section section-alt" id="docs" aria-labelledby="docs-title">
-      <div class="container">
-        <div class="section-head">
-          <h2 id="docs-title">Test documentation</h2>
-          <p class="muted">The documents that tie it all together, so anyone can trace a requirement to its test and its result.</p>
-        </div>
-        <div class="card trace">
-          <h3>Traceability matrix <span class="tag tag-sand">Example</span></h3>
-          <div class="scroll">
-            <table class="trace-table">
-              <thead><tr><th>Requirement</th><th>Acceptance criterion</th><th>Test cases</th><th>Result</th><th>Open bugs</th></tr></thead>
-              <tbody>
-                <tr><td>REQ-01 Transfer between wallets</td><td>Balance updates on both wallets within the same session</td><td>TC-01, TC-02</td><td><span class="res fail">Fail</span></td><td>BUG-01 (Critical, P1)</td></tr>
-                <tr><td>REQ-02 Multi-level approval</td><td>Requests over the limit need a second approver, and no one can approve their own request</td><td>TC-05, TC-06</td><td><span class="res pass">Pass</span></td><td>None</td></tr>
-                <tr><td>REQ-03 Identity check at sign-up</td><td>Users can't transact until verification is approved</td><td>TC-03, TC-04</td><td><span class="res pass">Pass</span></td><td>None</td></tr>
-                <tr><td>REQ-04 Quiz length setting</td><td>Only 1–50 questions are accepted</td><td>TC-08</td><td><span class="res fail">Fail</span></td><td>BUG-03 (Major, P2)</td></tr>
-              </tbody>
-            </table>
-          </div>
-        </div>
-        <div class="grid grid-3 docs">
-          <article class="card"><h3>Test plan</h3><ul><li>Scope: in and out</li><li>Features and risks, ranked</li><li>Test types and environments</li><li>Entry and exit criteria</li><li>Schedule and owners</li></ul></article>
-          <article class="card"><h3>Regression checklist</h3><ul><li>Critical user journeys first</li><li>Payment failure and reversal paths</li><li>Web and mobile, each supported version</li><li>Automated suite (Playwright) results</li><li>Previously fixed bugs re-checked</li></ul></article>
-          <article class="card"><h3>Test summary report</h3><ul><li>What was tested, and what wasn't</li><li>Pass and fail counts per feature</li><li>Open bugs by severity and priority</li><li>Defect density and escape rate</li><li>Go / no-go recommendation</li></ul></article>
-        </div>
       </div>
     </section>
 
@@ -286,7 +212,7 @@
         <div class="ac-block">
         <div class="section-head" data-reveal>
           <h3 class="sub-h" id="ac-title">Acceptance criteria you can tick</h3>
-          <p class="muted">Pick a feature and tick each criterion as it passes. Once every criterion is met, the feature meets the definition of done and is ready for UAT. Each criterion links to the test case above that checks it.</p>
+          <p class="muted">Pick a feature and tick each criterion as it passes. Once every criterion is met, the feature meets the definition of done and is ready for UAT.</p>
         </div>
         <div class="sheet-picker" role="radiogroup" aria-label="Feature" id="feature-picker" data-reveal style="--d:.1s"></div>
         <div class="ac-card card" id="ac-card" aria-live="polite"></div>
